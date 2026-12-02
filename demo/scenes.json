@@ -1,0 +1,59 @@
+{
+  "voice": "en-US-GuyNeural",
+  "rate": "+25%",
+  "pitch": "+10Hz",
+  "voiceOffset": 0.28,
+  "scenes": [
+    {
+      "id": "intro",
+      "title": "WELCOME TO THE MOHALLA",
+      "kicker": "0% productivity · 100% vibes",
+      "emoji": "👆",
+      "minDuration": 4.6,
+      "narration": "Welcome to Bas Click Karo: a Pakistani street where every click achieves absolutely nothing."
+    },
+    {
+      "id": "chai_ride",
+      "title": "CAFFEINE + COMMUTE",
+      "kicker": "Strong chai. Decorative meter.",
+      "emoji": "☕",
+      "minDuration": 5.4,
+      "narration": "Order dangerously strong chai, then hire a rickshaw with a purely decorative meter.",
+      "sfx": [{"src": "audio/rickshaw-engine.mp3", "at": 2.4, "volume": 0.34}]
+    },
+    {
+      "id": "uncle_blackout",
+      "title": "SOCIAL DAMAGE",
+      "kicker": "Free advice. Free load shedding.",
+      "emoji": "⚡",
+      "minDuration": 6.1,
+      "narration": "Get audited by Uncle, touch one suspicious pole, and receive complimentary load shedding.",
+      "sfx": [{"src": "audio/laugh.mp3", "at": 0.65, "volume": 0.34}]
+    },
+    {
+      "id": "gossip_cat",
+      "title": "LOCAL INTELLIGENCE",
+      "kicker": "Breaking news, then meow.",
+      "emoji": "💬",
+      "minDuration": 6.0,
+      "narration": "Open the group chat for breaking gossip, then consult Billo, our highly qualified cat.",
+      "sfx": [{"src": "audio/cat-meow.mp3", "at": 4.1, "volume": 0.5}]
+    },
+    {
+      "id": "cricket_chaos",
+      "title": "UNSUPERVISED MODE",
+      "kicker": "Hit everything. Press the button.",
+      "emoji": "🏏",
+      "minDuration": 6.2,
+      "narration": "Play street cricket, hit everything, and press the button that clearly says don't. Obviously."
+    },
+    {
+      "id": "quiz",
+      "title": "CERTIFIED APNA BANDA",
+      "kicker": "The citizenship department has spoken.",
+      "emoji": "🇵🇰",
+      "minDuration": 7.8,
+      "narration": "Finally, prove you're Pakistani: chai color, fake five-minute arrivals, and advanced guest avoidance. Ninety-four percent. Certified."
+    }
+  ]
+}

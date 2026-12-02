@@ -5,7 +5,12 @@
   "scripts": {
     "dev": "next dev --hostname 0.0.0.0",
     "build": "next build",
-    "start": "node scripts/serve.mjs"
+    "start": "node scripts/serve.mjs",
+    "demo:voice": ".venv\\Scripts\\python.exe scripts/demo/generate_voice.py",
+    "demo:capture": "node scripts/demo/capture.mjs",
+    "demo:render": "remotion render video/index.ts DemoVideo demo/output/bas-click-karo-english.mp4 --codec=h264 --crf=18",
+    "demo:review": "remotion still video/index.ts ReviewSheet demo/output/review-sheet.png",
+    "demo:all": "node scripts/demo/pipeline.mjs"
   },
   "dependencies": {
     "next": "^15.5.12",
@@ -13,10 +18,18 @@
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "typescript": "^5.8.0",
+    "@playwright/test": "1.63.0",
+    "@remotion/captions": "4.0.526",
+    "@remotion/cli": "4.0.526",
+    "@remotion/google-fonts": "4.0.526",
+    "@remotion/media": "4.0.526",
+    "@remotion/renderer": "4.0.526",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0"
+    "@types/react-dom": "^19.0.0",
+    "remotion": "4.0.526",
+    "tsx": "4.23.15",
+    "typescript": "^5.8.0"
   },
   "overrides": {
     "postcss": "^8.5.23"

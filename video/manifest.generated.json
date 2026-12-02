@@ -1,0 +1,168 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalDuration": 39.47,
+  "videoTrimStart": 1.266,
+  "video": "demo/raw/demo.webm",
+  "voice": "en-US-GuyNeural",
+  "music": "demo/music/meme-beat.wav",
+  "scenes": [
+    {
+      "id": "intro",
+      "title": "WELCOME TO THE MOHALLA",
+      "kicker": "0% productivity · 100% vibes",
+      "emoji": "👆",
+      "minDuration": 4.6,
+      "narration": "Welcome to Bas Click Karo: a Pakistani street where every click achieves absolutely nothing.",
+      "start": 0,
+      "duration": 5.87,
+      "audioDuration": 4.69,
+      "voiceOffset": 0.28,
+      "audio": "demo/voice/intro.mp3"
+    },
+    {
+      "id": "chai_ride",
+      "title": "CAFFEINE + COMMUTE",
+      "kicker": "Strong chai. Decorative meter.",
+      "emoji": "☕",
+      "minDuration": 5.4,
+      "narration": "Order dangerously strong chai, then hire a rickshaw with a purely decorative meter.",
+      "sfx": [
+        {
+          "src": "audio/rickshaw-engine.mp3",
+          "at": 2.4,
+          "volume": 0.34
+        }
+      ],
+      "start": 5.87,
+      "duration": 5.57,
+      "audioDuration": 4.39,
+      "voiceOffset": 0.28,
+      "audio": "demo/voice/chai_ride.mp3"
+    },
+    {
+      "id": "uncle_blackout",
+      "title": "SOCIAL DAMAGE",
+      "kicker": "Free advice. Free load shedding.",
+      "emoji": "⚡",
+      "minDuration": 6.1,
+      "narration": "Get audited by Uncle, touch one suspicious pole, and receive complimentary load shedding.",
+      "sfx": [
+        {
+          "src": "audio/laugh.mp3",
+          "at": 0.65,
+          "volume": 0.34
+        }
+      ],
+      "start": 11.44,
+      "duration": 6.1,
+      "audioDuration": 4.61,
+      "voiceOffset": 0.28,
+      "audio": "demo/voice/uncle_blackout.mp3"
+    },
+    {
+      "id": "gossip_cat",
+      "title": "LOCAL INTELLIGENCE",
+      "kicker": "Breaking news, then meow.",
+      "emoji": "💬",
+      "minDuration": 6,
+      "narration": "Open the group chat for breaking gossip, then consult Billo, our highly qualified cat.",
+      "sfx": [
+        {
+          "src": "audio/cat-meow.mp3",
+          "at": 4.1,
+          "volume": 0.5
+        }
+      ],
+      "start": 17.54,
+      "duration": 6,
+      "audioDuration": 4.63,
+      "voiceOffset": 0.28,
+      "audio": "demo/voice/gossip_cat.mp3"
+    },
+    {
+      "id": "cricket_chaos",
+      "title": "UNSUPERVISED MODE",
+      "kicker": "Hit everything. Press the button.",
+      "emoji": "🏏",
+      "minDuration": 6.2,
+      "narration": "Play street cricket, hit everything, and press the button that clearly says don't. Obviously.",
+      "start": 23.54,
+      "duration": 6.51,
+      "audioDuration": 5.33,
+      "voiceOffset": 0.28,
+      "audio": "demo/voice/cricket_chaos.mp3"
+    },
+    {
+      "id": "quiz",
+      "title": "CERTIFIED APNA BANDA",
+      "kicker": "The citizenship department has spoken.",
+      "emoji": "🇵🇰",
+      "minDuration": 7.8,
+      "narration": "Finally, prove you're Pakistani: chai color, fake five-minute arrivals, and advanced guest avoidance. Ninety-four percent. Certified.",
+      "start": 30.05,
+      "duration": 9.42,
+      "audioDuration": 8.24,
+      "voiceOffset": 0.28,
+      "audio": "demo/voice/quiz.mp3"
+    }
+  ],
+  "captions": [
+    {
+      "text": "Welcome to Bas Click Karo: a Pakistani street where every click achieves absolutely nothing.",
+      "start": 0.38,
+      "end": 4.97,
+      "scene": "intro"
+    },
+    {
+      "text": "Order dangerously strong chai, then hire a rickshaw with a purely decorative meter.",
+      "start": 6.25,
+      "end": 10.54,
+      "scene": "chai_ride"
+    },
+    {
+      "text": "Get audited by Uncle, touch one suspicious pole, and receive complimentary load shedding.",
+      "start": 11.82,
+      "end": 16.33,
+      "scene": "uncle_blackout"
+    },
+    {
+      "text": "Open the group chat for breaking gossip, then consult Billo, our highly qualified cat.",
+      "start": 17.92,
+      "end": 22.45,
+      "scene": "gossip_cat"
+    },
+    {
+      "text": "Play street cricket, hit everything, and press the button that clearly says don't.",
+      "start": 23.92,
+      "end": 27.82,
+      "scene": "cricket_chaos"
+    },
+    {
+      "text": "Obviously.",
+      "start": 27.77,
+      "end": 29.15,
+      "scene": "cricket_chaos"
+    },
+    {
+      "text": "Finally, prove you're Pakistani: chai color, fake five-minute arrivals, and advanced guest avoidance.",
+      "start": 30.43,
+      "end": 35.44,
+      "scene": "quiz"
+    },
+    {
+      "text": "Ninety-four percent.",
+      "start": 35.39,
+      "end": 37.14,
+      "scene": "quiz"
+    },
+    {
+      "text": "Certified.",
+      "start": 37.14,
+      "end": 38.57,
+      "scene": "quiz"
+    }
+  ],
+  "captureWallTime": 44.9
+}
