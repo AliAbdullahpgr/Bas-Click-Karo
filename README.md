@@ -1,5 +1,7 @@
 # Bas Click Karo
 
+**Live:** https://bas-click-karo.vercel.app
+
 A static Next.js Pakistani street playground. No signup, backend, database, or external asset requests.
 
 ## Run
