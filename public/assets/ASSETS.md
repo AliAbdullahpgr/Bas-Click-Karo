@@ -7,11 +7,10 @@ Generated with the built-in GPT image generation tool. Original PNG alpha channe
 - street-clean.png — environment plate, edited from the supplied reference. No baked-in digital controls.
 - rickshaw-real.png — transparent photographic rickshaw and driver.
 - chai-real.png — transparent karak chai glass and saucer.
-- cat-cutout.png — final transparent cat, refined from cat-real.png.
+- cat-cutout.png — final transparent cat.
 - chair-real.png — transparent weathered red plastic chair.
-- bat.svg — original code-native bat cursor/prop.
-
-The original reference and first-pass SVG props remain for reference. cat-real.png is the initial generated cat.
+- cricket-bat-real.png — photographic cricket bat prop.
+- bat.svg — cricket-mode cursor.
 
 ## Final prompts
 
@@ -24,10 +23,7 @@ Use case: photorealistic-natural. Asset type: transparent PNG cutout sprite for 
 ### chai-real.png
 Single photorealistic clear glass of Pakistani caramel karak chai on a small steel saucer, full object visible, warm golden light, front three-quarter view, isolated cutout on genuine transparent alpha background. No table, no other objects, no smoke, no text, no checkerboard. A realistic photographic sprite to layer on a website.
 
-### cat-real.png
-Photorealistic transparent PNG cutout game prop: a relaxed realistic Pakistani street tabby cat with white chest and paws, sitting upright, whole body and long curled tail fully in frame, looking toward viewer, warm golden evening light. Single cat only on genuine transparent alpha background. No ground, no backdrop, no checkerboard pattern, no text, no accessories. Detailed soft natural fur, charming curious expression. Suitable to layer into a photographic Lahore street scene.
-
-### cat-cutout.png (edit of cat-real.png)
+### cat-cutout.png
 Background extraction edit. Preserve exactly this tabby cat pose, fur, face, entire paws and tail. Remove ALL background and ALL brown/gold/black halo and ALL ground shadow around the cat. True transparent alpha everywhere outside the fur silhouette. The current image has a large colored halo which MUST be removed; cut cleanly to the fur, delicate whiskers allowed. No rectangular backdrop, no gradient, no checkerboard, no colored glow. Single photorealistic cat cutout.
 
 ### chair-real.png
