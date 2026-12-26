@@ -1,0 +1,3 @@
+{
+  "ignoreCommand": "BASE=\"${VERCEL_GIT_PREVIOUS_SHA:-}\"; if [ -n \"$BASE\" ]; then git cat-file -e \"$BASE^{commit}\" 2>/dev/null || exit 1; else BASE=$(git rev-parse --verify HEAD^ 2>/dev/null) || exit 1; fi; HEAD_SHA=$(git rev-parse --verify HEAD 2>/dev/null) || exit 1; [ \"$BASE\" != \"$HEAD_SHA\" ] || exit 1; git diff --quiet \"$BASE\" HEAD -- . ':(exclude)*.md' ':(exclude)docs/**' ':(exclude)screenshots/**' ':(exclude)LICENSE' ':(exclude).github/**' 2>/dev/null"
+}
